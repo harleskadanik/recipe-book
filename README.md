@@ -3,4 +3,4 @@
 A collection of recipes written in Markdown.
 
 ## Recipes
-- (no recipes yet)
+- [Pancakes](recipes/pancakes.md)
